@@ -1,4 +1,4 @@
-# AKZ College Campus Wireless Network Design \& WLC Simulation
+# AKZ College Campus Wireless Network Design & WLC Simulation
 
 
 
