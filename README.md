@@ -105,7 +105,7 @@ A deliberate engineering distinction was maintained between the **physical site 
 ├── packet tracer files
 │   └── AKZ College WLC Simulation.pkt   # Full Packet Tracer simulation file
 ├── images/
-│   ├── network diagram.png              # Architectural diagram (3 floors)
+│   ├── network diagram.GPEG             # Architectural diagram (3 floors)
 │   ├── packet tracer topology.png       # Completed PT topology + ICMP proof
 │   └── wlc interface.png                # Cisco 3504 WLC dashboard screenshot
 ├── docs/
