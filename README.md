@@ -2,9 +2,9 @@
 
 
 
-!\[Cisco Packet Tracer](https://img.shields.io/badge/Simulator-Cisco\_Packet\_Tracer-blue?style=flat-square\&logo=cisco)
-!\[Wireless Standard](https://img.shields.io/badge/Standard-Wi--Fi\_6\_(802.11ax)-green?style=flat-square)
-!\[Network Security](https://img.shields.io/badge/Security-WPA2--PSK\_%7C\_802.1X\_(Design)-orange?style=flat-square)
+![Cisco Packet Tracer](https://img.shields.io/badge/Simulator-Cisco\_Packet\_Tracer-blue?style=flat-square\&logo=cisco)
+![Wireless Standard](https://img.shields.io/badge/Standard-Wi--Fi\_6\_(802.11ax)-green?style=flat-square)
+![Network Security](https://img.shields.io/badge/Security-WPA2--PSK\_%7C\_802.1X\_(Design)-orange?style=flat-square)
 
 
 
