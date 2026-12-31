@@ -27,7 +27,7 @@ Each floor was systematically divided into three functional zones (**Right Wing*
 |**Second Floor** (Research \& Advanced Labs)|9 APs|4 APs|9 APs|**20 APs**|
 |**Total Building Coverage**|**21 APs**|**10 APs**|**31 APs**|**60 APs**|
 
-> \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*Note:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\* Detailed room-by-room AP placement tables and physical coverage justification are documented in the project report (`docs/WLC.docx`).
+> Note: Detailed room-by-room AP placement tables and physical coverage justification are documented in the project report (`docs/WLC.docx`).
 
 
 
@@ -102,14 +102,14 @@ A deliberate engineering distinction was maintained between the **physical site 
 ## Repository Structure
 
 ```text
-├── packet\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_tracer\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_files/
-│   └── AKZ\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_College\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_WLC\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_Simulation.pkt   # Full Packet Tracer simulation file
+├── packet tracer files
+│   └── AKZ College WLC Simulation.pkt   # Full Packet Tracer simulation file
 ├── images/
-│   ├── network\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_diagram.png              # Architectural diagram (3 floors)
-│   ├── packet\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_tracer\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_topology.png       # Completed PT topology + ICMP proof
-│   └── wlc\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_interface.png                # Cisco 3504 WLC dashboard screenshot
+│   ├── network diagram.png              # Architectural diagram (3 floors)
+│   ├── packet tracer topology.png       # Completed PT topology + ICMP proof
+│   └── wlc interface.png                # Cisco 3504 WLC dashboard screenshot
 ├── docs/
-│   └── WLC.docx                         # Full site survey report \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\& tables
+│   └── WLC.docx                         # Full site survey report tables
 └── README.md                            # Project documentation
 ```
 
